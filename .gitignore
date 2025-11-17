@@ -1,0 +1,19 @@
+# Node
+node_modules/
+.next/
+
+# Python
+env/
+venv/
+__pycache__/
+*.pyc
+
+# Django media
+media/
+banner_imgs/
+event/
+rooms/
+website/
+
+# Misc
+*.log
